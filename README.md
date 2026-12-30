@@ -27,9 +27,9 @@ Overall score: **3.3 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 9/30 approved changesets -- score normalized to 3
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Code-Review** (3/10) — Found 9/30 approved changesets -- score normalized to 3
 
 ## Source
 
@@ -45,22 +45,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 60,088 · **Forks**: 3,194 · **Open issues**: 363 · **Contributors**: 40
+- **Stars**: 60,095 · **Forks**: 3,195 · **Open issues**: 363 · **Contributors**: 40
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 53 · **Open PRs**: 64 · **Closed issues**: 241 · **Open issues**: 122 · **Commits**: 165
+- **Releases**: 14 · **Merged PRs**: 53 · **Open PRs**: 67 · **Closed issues**: 241 · **Open issues**: 122 · **Commits**: 165
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 3 | 0 | 2 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 4 | 0 | 5 | 0 |
-| 90d | 2026-09-30 | 0 | 0 | 4 | 0 | 6 | 0 |
-| last180d | 2026-07-02 | 0 | 0 | 8 | 0 | 9 | 0 |
-| 360d | 2026-01-03 | 0 | 0 | 11 | 2 | 15 | 0 |
-| last720d | 2025-01-08 | 0 | 0 | 21 | 2 | 24 | 0 |
+| 30d | 2026-11-30 | 0 | 0 | 5 | 0 | 2 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 7 | 0 | 4 | 0 |
+| 90d | 2026-10-01 | 0 | 0 | 7 | 0 | 6 | 0 |
+| last180d | 2026-07-03 | 0 | 0 | 11 | 0 | 8 | 0 |
+| 360d | 2026-01-04 | 0 | 0 | 14 | 2 | 15 | 0 |
+| last720d | 2025-01-09 | 0 | 0 | 24 | 2 | 24 | 0 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for mkcert lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:56:45Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:37:04Z._

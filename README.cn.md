@@ -27,9 +27,9 @@ x install mkcert
 
 评分最低的几项:
 
-- **Code-Review** (3/10) — Found 9/30 approved changesets -- score normalized to 3
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Code-Review** (3/10) — Found 9/30 approved changesets -- score normalized to 3
 
 ## 源代码
 
@@ -45,22 +45,22 @@ x install mkcert
 
 ## 流行度
 
-- **Star**: 60,088 · **Fork**: 3,194 · **开放 issue**: 363 · **贡献者**: 40
+- **Star**: 60,095 · **Fork**: 3,195 · **开放 issue**: 363 · **贡献者**: 40
 
 ## 累计统计
 
-- **发布数**: 14 · **已合并 PR**: 53 · **开放 PR**: 64 · **已关闭 issue**: 241 · **开放 issue**: 122 · **提交数**: 165
+- **发布数**: 14 · **已合并 PR**: 53 · **开放 PR**: 67 · **已关闭 issue**: 241 · **开放 issue**: 122 · **提交数**: 165
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 3 | 0 | 2 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 4 | 0 | 5 | 0 |
-| 90d | 2026-09-30 | 0 | 0 | 4 | 0 | 6 | 0 |
-| last180d | 2026-07-02 | 0 | 0 | 8 | 0 | 9 | 0 |
-| 360d | 2026-01-03 | 0 | 0 | 11 | 2 | 15 | 0 |
-| last720d | 2025-01-08 | 0 | 0 | 21 | 2 | 24 | 0 |
+| 30d | 2026-11-30 | 0 | 0 | 5 | 0 | 2 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 7 | 0 | 4 | 0 |
+| 90d | 2026-10-01 | 0 | 0 | 7 | 0 | 6 | 0 |
+| last180d | 2026-07-03 | 0 | 0 | 11 | 0 | 8 | 0 |
+| 360d | 2026-01-04 | 0 | 0 | 14 | 2 | 15 | 0 |
+| last720d | 2025-01-09 | 0 | 0 | 24 | 2 | 24 | 0 |
 
 ## Release 资产
 
@@ -83,4 +83,4 @@ mkcert 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:56:45Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:37:05Z._
